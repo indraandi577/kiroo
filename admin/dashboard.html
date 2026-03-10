@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">Admin Panel - SMP Integral Hidayatullah</a>
+            <div>
+                <span class="text-white me-3"><i class="bi bi-person-circle"></i> Admin</span>
+                <a href="login.html" class="btn btn-sm btn-light">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3 col-lg-2 admin-sidebar p-0">
+                <div class="list-group list-group-flush">
+                    <a href="dashboard.html" class="list-group-item list-group-item-action active">
+                        <i class="bi bi-speedometer2"></i> Dashboard
+                    </a>
+                    <a href="manage.html" class="list-group-item list-group-item-action">
+                        <i class="bi bi-newspaper"></i> Kelola Konten
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-9 col-lg-10 admin-content">
+                <h2 class="mb-4">Dashboard</h2>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-3">
+                        <div class="card bg-primary text-white">
+                            <div class="card-body">
+                                <h6>Total Pendaftar</h6>
+                                <h2>125</h2>
+                                <small><i class="bi bi-arrow-up"></i> +15 bulan ini</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card bg-success text-white">
+                            <div class="card-body">
+                                <h6>Terverifikasi</h6>
+                                <h2>98</h2>
+                                <small><i class="bi bi-check-circle"></i> 78%</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card bg-warning text-white">
+                            <div class="card-body">
+                                <h6>Menunggu Verifikasi</h6>
+                                <h2>27</h2>
+                                <small><i class="bi bi-clock"></i> Perlu tindakan</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card bg-info text-white">
+                            <div class="card-body">
+                                <h6>Total Informasi</h6>
+                                <h2>35</h2>
+                                <small><i class="bi bi-newspaper"></i> Artikel</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">Pendaftar Terbaru</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Nama</th>
+                                        <th>Email</th>
+                                        <th>Status</th>
+                                        <th>Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Ahmad Fauzi</td>
+                                        <td>ahmad@email.com</td>
+                                        <td><span class="badge bg-warning">Menunggu</span></td>
+                                        <td><button class="btn btn-sm btn-primary">Verifikasi</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Siti Nurhaliza</td>
+                                        <td>siti@email.com</td>
+                                        <td><span class="badge bg-success">Terverifikasi</span></td>
+                                        <td><button class="btn btn-sm btn-info">Detail</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

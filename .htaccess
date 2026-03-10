@@ -1,0 +1,12 @@
+Options +FollowSymLinks
+RewriteEngine On
+
+# Allow access to all files
+<FilesMatch ".*">
+    Require all granted
+</FilesMatch>
+
+# Protect sensitive files
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>

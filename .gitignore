@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Uploaded files
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+assets/images/informasi/*
+!assets/images/informasi/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak

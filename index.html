@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP Integral Hidayatullah Kebumen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">SMP Integral Hidayatullah</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profil.html">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="informasi.html">Informasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-warning text-dark ms-2 px-3" href="pendaftaran.html">Pendaftaran</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel dengan Foto + Overlay Biru Tosca -->
+    <!-- 
+        CARA GANTI FOTO HERO:
+        1. Siapkan 3 foto (1920x1080 px, landscape, JPG)
+        2. Rename: hero-1.jpg, hero-2.jpg, hero-3.jpg
+        3. Copy ke: assets/images/hero/
+        4. Refresh browser (Ctrl + F5)
+        
+        Foto akan tampil dengan overlay biru tosca transparan!
+        Baca: CARA_GANTI_FOTO_HERO.md
+    -->
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="assets/images/hero/hero-1.jpg" class="d-block w-100 hero-image" alt="Hero 1">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="display-3 fw-bold mb-4">Selamat Datang di SMP Integral Hidayatullah Kebumen</h1>
+                    <p class="lead mb-4">Membentuk Generasi Berakhlak Mulia dan Berprestasi</p>
+                    <a href="pendaftaran.html" class="btn btn-warning btn-lg px-5">Daftar Sekarang</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assets/images/hero/hero-2.jpg" class="d-block w-100 hero-image" alt="Hero 2">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="display-3 fw-bold mb-4">Pendidikan Berkualitas</h1>
+                    <p class="lead mb-4">Dengan Kurikulum Terintegrasi dan Fasilitas Modern</p>
+                    <a href="profil.html" class="btn btn-light btn-lg px-5">Lihat Profil</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assets/images/hero/hero-3.jpg" class="d-block w-100 hero-image" alt="Hero 3">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="display-3 fw-bold mb-4">Raih Prestasi Bersama Kami</h1>
+                    <p class="lead mb-4">Program Unggulan dan Ekstrakurikuler Beragam</p>
+                    <a href="informasi.html" class="btn btn-warning btn-lg px-5">Info Lebih Lanjut</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="display-5 fw-bold text-primary mb-4">Tentang Kami</h2>
+                    <p class="lead">SMP Integral Hidayatullah Kebumen adalah lembaga pendidikan yang menggabungkan kurikulum nasional dengan nilai-nilai Islam.</p>
+                    <p>Kami berkomitmen untuk membentuk siswa yang tidak hanya cerdas secara akademik, tetapi juga memiliki akhlak mulia dan karakter yang kuat.</p>
+                    <a href="profil.html" class="btn btn-primary mt-3">Selengkapnya <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="placeholder-image">
+                        <i class="bi bi-image"></i>
+                        <p>Foto Sekolah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-award text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="mt-3">Program Unggulan</h5>
+                            <p>Tahfidz, Bahasa Arab & Inggris, Sains & Teknologi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-people text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="mt-3">Tenaga Pendidik</h5>
+                            <p>Guru profesional dan berpengalaman</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-building text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="mt-3">Fasilitas Lengkap</h5>
+                            <p>Lab komputer, perpustakaan, lapangan olahraga</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 SMP Integral Hidayatullah Kebumen. All Rights Reserved.</p>
+            <div class="mt-2">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com/smpintegralhidayatullahkebumen" target="_blank" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                <a href="https://wa.me/6281391359126" target="_blank" class="text-white"><i class="bi bi-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6281391359126?text=Halo%20SMP%20Integral%20Hidayatullah%20Kebumen,%20saya%20ingin%20bertanya" 
+       class="whatsapp-float" 
+       target="_blank"
+       title="Chat WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>
